@@ -1,0 +1,30 @@
+.header{
+    background-color: darkkhaki;
+    color: darkslategray;
+    text-align: center;
+}
+
+nav a {
+    color :rgb(0, 100, 139);
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.text {
+    background-color: lightyellow;
+}
+.button {
+    background-color: tan;
+    cursor: pointer;
+}
+
+.text1 {
+    color:brown;
+    text-decoration:wavy overline;
+    text-decoration-thickness: 10px;
+    text-decoration-color: darkkhaki;
+}
